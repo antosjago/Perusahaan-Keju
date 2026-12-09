@@ -1,452 +1,386 @@
 <!doctype html>
 <html lang="id">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CheeseBool — Keju Artisanal Lokal dengan Kualitas Global</title>
+ <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CheeseBool — Keju Artisanal Lokal (Simulasi)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
- <script>if("scrollRestoration" in history)history.scrollRestoration="manual";document.documentElement.classList.add("intro");setTimeout(function(){document.documentElement.classList.remove("intro")},7000)</script>
-</head>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Jost:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+ </head>
  <body>
-  <div id="pembuka" aria-hidden="true">
-   <div class="tirai kiri"></div><div class="tirai kanan"></div>
-   <div class="pembuka-isi">
-    <svg class="logo-besar" viewBox="-2 -2 38 34" width="150" height="132">
-     <defs><linearGradient id="emas" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE9A8"/><stop offset="1" stop-color="#C9A04E"/></linearGradient></defs>
-     <path class="isi" d="M2 26 L32 26 L32 4 Z" fill="url(#emas)"/>
-     <path class="sisi" pathLength="1" d="M2 26 L32 26 L32 4 Z"/>
-     <circle class="l" cx="22" cy="17" r="2.6" style="animation-delay:1.55s"/>
-     <circle class="l" cx="14" cy="22" r="1.8" style="animation-delay:1.7s"/>
-     <circle class="l" cx="28" cy="24" r="1.3" style="animation-delay:1.85s"/>
-    </svg>
-    <div class="nama"><span style="--i:0">C</span><span style="--i:1">h</span><span style="--i:2">e</span><span style="--i:3">e</span><span style="--i:4">s</span><span style="--i:5">e</span><span class="b" style="--i:6">B</span><span class="b" style="--i:7">o</span><span class="b" style="--i:8">o</span><span class="b" style="--i:9">l</span></div>
-    <div class="sub">Keju Artisanal Lokal</div>
-    <div class="garis"><i></i></div>
+  <div id="intro" aria-hidden="true">
+   <svg class="wedge" viewBox="0 0 100 80">
+    <path d="M6 72 L96 14 L96 72 Z" stroke="#e9b862" stroke-width="2" stroke-linejoin="round" /> <circle cx="70" cy="52" r="6" /><circle cx="84" cy="38" r="3.6" />
+   </svg>
+   <div class="word">
+    Cheese<i>Bool</i>
    </div>
+   <div class="rule"></div>
+   <div class="skip">Ketuk untuk lewati</div>
   </div>
-  <div id="progress"></div>
-  <nav>
-   <div class="wrap">
-    <a href="#top" class="brand"> 
-     <svg width="34" height="30" viewBox="0 0 34 30" aria-hidden="true">
-      <path d="M2 26 L32 26 L32 4 Z" fill="#F4B41A" stroke="#3E2723" stroke-width="2" stroke-linejoin="round" /><circle cx="22" cy="17" r="2.6" fill="#FFFDF7" stroke="#3E2723" stroke-width="1.4" /><circle cx="14" cy="22" r="1.8" fill="#FFFDF7" stroke="#3E2723" stroke-width="1.4" /><circle cx="28" cy="24" r="1.3" fill="#FFFDF7" stroke="#3E2723" stroke-width="1.2" />
+  <header>
+   <div class="wrap nav">
+    <a href="#top" class="brand" id="top"> 
+     <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+      <path d="M3 32 L20 6 L37 32 Z" fill="#c8913a" /><path d="M3 32 L20 6 L20 32 Z" fill="#7a4a1e" /><circle cx="26" cy="22" r="2.2" fill="#fff6e4" /><circle cx="14" cy="26" r="1.6" fill="#fff6e4" />
      </svg> 
-     <span>CheeseBool<small>Keju Artisanal</small></span> 
-    </a>
-    <div class="navlinks">
-     <a href="#tentang">Tentang</a> <a href="#produk">Produk</a> <a href="#keunggulan">Keunggulan</a> <a href="#kontak">Kontak</a> <a class="btn btn-dark" href="#kontak">Konsultasi B2B</a>
-    </div>
-   </div>
-  </nav>
-  <!-- 1. COVER -->
-  <section id="top" class="hero-section" style="padding-top:150px">
-   <div class="wrap hero">
-    <div>
-     <span class="eyebrow">Keju Artisanal · Sejak 2022</span>
-     <h1 class="display">Cheese<span>Bool</span></h1>
-     <p class="tagline">Keju Artisanal Lokal dengan Kualitas Global</p>
-     <p class="lead">Kami mengolah susu segar dari peternak lokal menjadi keju artisanal yang hangat di lidah, konsisten di setiap kemasan, dan dibuat dengan tangan yang peduli.</p>
-     <div class="hero-ctas">
-      <a class="btn btn-gold" href="#produk">Lihat Katalog Produk →</a> <a class="btn btn-ghost" href="#tentang">Kenali Kami</a>
-     </div>
-    </div>
-    <div class="hero-photo">
-     <img src="mozarela.png" alt="Keju artisanal meleleh dengan tarikan keju yang lembut">
-     <div class="hero-tag">
-      <b>100%</b>susu segar lokal
-     </div>
-    </div>
-   </div>
-  </section>
-  <div class="pita" aria-hidden="true"><div><span>100% Susu Segar Lokal</span><i>✦</i><span>Keju Buatan Tangan</span><i>✦</i><span>Mozzarella</span><i>✦</i><span>Cheddar</span><i>✦</i><span>Keju Krim</span><i>✦</i><span>Keju Oles</span><i>✦</i><span>#KejuLokalJugaBisa</span><i>✦</i><span>100% Susu Segar Lokal</span><i>✦</i><span>Keju Buatan Tangan</span><i>✦</i><span>Mozzarella</span><i>✦</i><span>Cheddar</span><i>✦</i><span>Keju Krim</span><i>✦</i><span>Keju Oles</span><i>✦</i><span>#KejuLokalJugaBisa</span><i>✦</i></div></div>
-  <!-- TARIK KEJU -->
-  <section id="tarik">
-   <div class="wrap tarik-grid">
-    <div class="tarik-txt">
-     <span class="eyebrow">Coba Sendiri</span>
-     <h2 class="display">Tarik kejunya,<br>rasakan melarnya.</h2>
-     <p class="lead">Seret gumpalan keju ke bawah. Makin jauh ditarik, untaiannya makin tipis, sampai akhirnya putus.</p>
-     <div class="tarik-skor">
-      <div><b id="tarikNilai">0</b><span>cm tarikan sekarang</span></div>
-      <div><b id="tarikRekor">0</b><span>cm rekor kamu</span></div>
-     </div>
-     <p class="tarik-pesan" id="tarikPesan" aria-live="polite">Seret gumpalan keju di samping. Di keyboard, tahan panah bawah.</p>
-    </div>
-    <div class="tarik-stage">
-     <svg id="tarikSvg" viewBox="0 0 400 560" role="img" aria-label="Keju mozzarella yang bisa ditarik">
-      <defs>
-       <linearGradient id="kj" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF1BF"/><stop offset="1" stop-color="#F0B531"/></linearGradient>
-      </defs>
-      <path d="M60 520 Q200 468 340 520 L322 556 H78Z" fill="#8A5A3C"/>
-      <path d="M60 520 Q200 468 340 520" fill="none" stroke="#C99A62" stroke-width="5"/>
-      <path d="M60 30 H340 a22 22 0 0 1 0 44 H60 a22 22 0 0 1 0-44Z" fill="#1C1210"/>
-      <ellipse cx="200" cy="68" rx="62" ry="12" fill="url(#kj)"/>
-      <path id="jalur" fill="url(#kj)" stroke="#C9A04E" stroke-width="1.5"/>
-      <g id="gumpal" tabindex="0" role="slider" aria-label="Gumpalan keju, seret ke bawah" aria-valuemin="0" aria-valuemax="55" aria-valuenow="0">
-       <circle r="58" fill="transparent"/>
-       <ellipse rx="40" ry="25" fill="url(#kj)" stroke="#C9A04E" stroke-width="2"/>
-       <ellipse cx="-12" cy="-8" rx="13" ry="6" fill="#fff" opacity=".6"/>
-       <circle cx="14" cy="6" r="3.5" fill="#E9A92F" opacity=".7"/>
-      </g>
-     </svg>
-    </div>
-   </div>
-  </section>
-  <!-- 2. ABOUT TIMELINE -->
-  <section id="tentang" class="alt">
-   <div class="wrap">
-    <div class="about-split">
      <div>
-      <span class="eyebrow">Tentang Kami</span>
-      <h2 class="display">Dari susu segar
-       <br>
-       ke meja pelanggan.</h2>
-      <p class="lead">CheeseBool lahir dari keinginan sederhana: keju artisanal berkualitas global yang dibuat dari susu peternak di sekitar kita, bukan dari impor.</p>
+      <b>CheeseBool</b><small>Keju Artisanal</small>
+     </div> 
+    </a> <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
+    <nav class="links" id="links">
+     <a href="#tentang">Tentang</a> <a href="#produk">Produk</a> <a href="#keunggulan">Keunggulan</a> <a href="#kontak">Kontak</a> <a href="#kontak" class="btn btn-dark">Konsultasi B2B</a>
+    </nav>
+   </div>
+  </header>
+  <section class="hero">
+   <div class="wrap hero-grid">
+    <div>
+     <div class="eyebrow">Keju Artisanal · Sejak 2022</div>
+     <h1>Cheese<em>Bool</em></h1>
+     <div class="sub">Keju Artisanal Lokal dengan Kualitas Global</div>
+     <p class="body">Kami membuat keju dari susu segar lokal dengan proses yang hati-hati, agar setiap gigitan terasa jujur, hangat, dan kaya rasa.</p>
+     <div class="cta-row">
+      <a href="#produk" class="btn btn-ghost">Lihat Katalog Produk →</a> <a href="#tentang" class="btn btn-ghost">Kenali Kami</a>
      </div>
-     <img src="https://images.pexels.com/photos/28575893/pexels-photo-28575893.jpeg" alt="Aneka keju artisanal dan roti di atas papan kayu">
     </div>
-    <div class="timeline">
-     <div class="phase">
-      <div class="year">2022</div>
-      <h3>Didirikan</h3>
-      <p>Mulai mengolah susu segar peternak lokal menjadi keju artisanal berkualitas global.</p>
-     </div>
-     <div class="phase">
-      <div class="year">Tahun ke-1</div>
-      <h3>Pencapaian Pertama</h3>
-      <p>Terjual 5.000 kemasan dan dipercaya 50 UMKM kuliner Jabodetabek.</p>
-     </div>
-     <div class="phase">
-      <div class="year">Tahun ke-3</div>
-      <h3>Perluasan Usaha</h3>
-      <p>Ekspansi distribusi nasional dan peluncuran website ekosistem digital.</p>
+    <div class="arch">
+     <img src="https://images.pexels.com/photos/29450676/pexels-photo-29450676.jpeg" alt="Tangan menarik keju mozzarella yang meleleh">
+     <div class="tag">
+      100%<small>susu segar lokal</small>
      </div>
     </div>
    </div>
+   <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+     <span>Mozzarella</span><span>Cheddar</span><span>Keju Krim</span><span>Keju Oles</span><span>#KejuLokalBugaBisa</span><span>100% Susu Segar Lokal</span><span>Keju Buatan Tangan</span> <span>Mozzarella</span><span>Cheddar</span><span>Keju Krim</span><span>Keju Oles</span><span>#KejuLokalBugaBisa</span><span>100% Susu Segar Lokal</span><span>Keju Buatan Tangan</span>
+    </div>
+   </div>
   </section>
-  <!-- 3. VISION & MISSION -->
-  <section id="visi">
+  <section class="about" id="tentang">
+   <div class="wrap about-grid">
+    <div>
+     <div class="eyebrow">Tentang Kami</div>
+     <h2>Dari susu segar
+      <br>
+      ke meja pelanggan.</h2>
+     <p class="lead">CheeseBool lahir dari keinginan sederhana: membuat keju lokal yang bisa bersaing dengan kualitas global, dengan proses yang bisa dijelaskan dari awal sampai akhir.</p>
+     <span class="simulasi">Perusahaan simulasi</span>
+    </div>
+    <img class="photo" src="https://images.pexels.com/photos/8747538/pexels-photo-8747538.jpeg" alt="Keju bulat di atas papan kayu">
+   </div>
    <div class="wrap">
-    <span class="eyebrow">Visi &amp; Misi</span>
-    <h2 class="display">Arah yang kami pegang.</h2>
-    <div class="vm">
-     <div class="vm-card dark">
-      <span class="tag">Visi</span>
-      <h3>Produsen keju lokal terdepan</h3>
-      <p>Menjadi produsen keju lokal terdepan yang memberdayakan peternak dalam negeri.</p>
+    <div class="timeline">
+     <div class="tl">
+      <div class="dot"></div>
+      <h3>2022</h3>
+      <h4>Didirikan</h4>
+      <p>Produksi skala kecil dimulai dari dapur sendiri, dengan susu segar dari peternak lokal.</p>
      </div>
-     <div class="vm-card">
-      <span class="tag" style="color:var(--brown-2)">Misi</span>
+     <div class="tl">
+      <div class="dot"></div>
+      <h3>Tahun ke-1</h3>
+      <h4>Varian Pertama</h4>
+      <p>Mozzarella dan cheddar matang menjadi dua produk pertama yang dikembangkan.</p>
+     </div>
+     <div class="tl">
+      <div class="dot"></div>
+      <h3>Tahun ke-3</h3>
+      <h4>Perluasan Usaha</h4>
+      <p>Jangkauan kemitraan dengan kafe, dapur, dan toko makanan mulai diperluas.</p>
+     </div>
+    </div>
+    <p class="lead" style="margin-top:36px;font-size:14px">Linimasa ini adalah contoh simulasi untuk keperluan tugas.</p>
+   </div>
+  </section>
+  <section class="mission" id="misi">
+   <div class="wrap">
+    <div class="eyebrow">Arah &amp; Misi</div>
+    <h2>Arah yang kami pegang.</h2>
+    <div class="mission-grid">
+     <div class="card-dark">
+      <div class="eyebrow" style="color:var(--gold-2)">Visi</div>
+      <h3>Produsen keju lokal terdepan</h3>
+      <p>Menjadi produsen keju lokal yang berkelanjutan dan memberi nilai tambah bagi peternak dan pelanggan di seluruh negeri.</p>
+     </div>
+     <div class="card-light">
+      <div class="eyebrow">Misi</div>
       <h3>Tiga langkah kerja</h3>
-      <ol>
-       <li>Mengolah susu segar yang higienis.</li>
-       <li>Menyediakan keju yang terjangkau untuk ritel dan B2B.</li>
-       <li>Mengedukasi lewat resep dan panduan digital.</li>
+      <ol class="steps">
+       <li><b>01</b><span>Menggunakan susu segar yang higienis dan tercatat asalnya.</span></li>
+       <li><b>02</b><span>Menjalin kerja sama jangka panjang dengan mitra B2B.</span></li>
+       <li><b>03</b><span>Mengenalkan keju lokal lewat konten dan panduan digital.</span></li>
       </ol>
      </div>
     </div>
    </div>
   </section>
-  <!-- 4. CORE VALUES -->
-  <section id="nilai" class="alt">
+  <section class="values" id="nilai">
    <div class="wrap">
-    <span class="eyebrow">Nilai Inti</span>
-    <h2 class="display">Empat hal yang
-     <br>
-     tidak bisa ditawar.</h2>
-    <div class="values">
-     <div class="value">
-      <span class="n">01</span>
+    <div class="eyebrow">Nilai Inti</div>
+    <h2>Empat hal yang tidak bisa ditawar.</h2>
+    <div class="v-grid">
+     <div class="v">
+      <div class="n">01</div>
       <h3>Integritas</h3>
-      <p>Jujur soal kualitas, menjaga kebersihan, dan setia pada komitmen kehalalan proses.</p>
+      <p>Jujur soal bahan, proses, dan harga. Tidak ada yang disembunyikan.</p>
      </div>
-     <div class="value">
-      <span class="n">02</span>
+     <div class="v">
+      <div class="n">02</div>
       <h3>Kolaborasi</h3>
-      <p>Tumbuh bersama peternak lokal dan mitra usaha, bukan sendirian.</p>
+      <p>Tumbuh bersama peternak, mitra, dan tim, bukan sendirian.</p>
      </div>
-     <div class="value">
-      <span class="n">03</span>
+     <div class="v">
+      <div class="n">03</div>
       <h3>Keunggulan</h3>
-      <p>Rasa yang enak dan mutu yang konsisten, setiap hari, di setiap kemasan.</p>
+      <p>Rasa yang sama setiap kali, dengan perhatian pada detail kecil.</p>
      </div>
-     <div class="value">
-      <span class="n">04</span>
+     <div class="v">
+      <div class="n">04</div>
       <h3>Respek</h3>
-      <p>Peduli pada tim, pembeli, dan lingkungan tempat kami bekerja.</p>
+      <p>Pada alam, pada pekerja, dan pada pelanggan yang mempercayai kami.</p>
      </div>
     </div>
    </div>
   </section>
-  <!-- 5. PRODUCTS & SERVICES -->
-  <section id="produk">
+  <section class="products" id="produk">
    <div class="wrap">
-    <span class="eyebrow">Produk &amp; Layanan</span>
-    <h2 class="display">Katalog kami.</h2>
-    <p class="lead">Pilih ukuran yang sesuai untuk rumah, dapur, atau usaha Anda. Tekan tombol pesan untuk langsung chat dengan tim kami.</p>
-    <div class="products">
-     <article class="product">
-      <div class="foto"><img src="https://images.pexels.com/photos/32570609/pexels-photo-32570609.jpeg" alt="Mozzarella segar dengan tomat dan basil"></div>
+    <div class="eyebrow">Produk &amp; Layanan</div>
+    <h2>Katalog kami.</h2>
+    <p class="lead">Pilih ukuran yang sesuai untuk rumah, dapur, atau usaha Anda. Ikan tombol pesan untuk langsung chat dengan tim kami.</p>
+    <div class="p-grid">
+     <article class="p">
+      <img src="https://images.pexels.com/photos/32570604/pexels-photo-32570604.jpeg" alt="Mozzarella dengan tomat dan basil">
       <div class="body">
-       <span class="maker">CheeseBool</span>
+       <small>Segar</small>
        <h3>Mozzarella Artisanal</h3>
-       <p class="desc">Lembut, elastis, dan meleleh sempurna untuk pizza dan salad caprese.</p>
-       <div class="sizes">
-        <span>250 g</span><span>1 kg</span>
+       <p>Lembut dan lentur, cocok untuk pizza, salad, dan panggangan.</p>
+       <div class="spec">
+        <span>100 g</span><span>1 kg</span>
        </div>
-       <a class="btn btn-dark" href="https://wa.me/6281200002026?text=Halo%2C%20saya%20ingin%20pesan%20CheeseBool%20Mozzarella%20Artisanal" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+       <a class="btn btn-dark" href="https://wa.me/6281200002026?text=Halo%20CheeseBool%2C%20saya%20mau%20pesan%20Mozzarella" target="_blank" rel="noopener">Pesan via WhatsApp</a>
       </div>
      </article>
-     <article class="product">
-      <div class="foto"><img src="https://images.pexels.com/photos/41165120/pexels-photo-41165120.jpeg" alt="Blok keju cheddar yang sudah matang"></div>
+     <article class="p">
+      <img src="https://images.pexels.com/photos/41209922/pexels-photo-41209922.jpeg" alt="Keju cheddar iris di papan kayu">
       <div class="body">
-       <span class="maker">CheeseBool</span>
+       <small>Matang</small>
        <h3>Cheddar Lokal Matang</h3>
-       <p class="desc">Dimatangkan perlahan untuk rasa tajam yang hangat dan tekstur padat.</p>
-       <div class="sizes">
-        <span>250 g</span><span>2 kg</span>
+       <p>Rasa tajam yang berkembang selama proses pematangan.</p>
+       <div class="spec">
+        <span>200 g</span><span>2 kg</span>
        </div>
-       <a class="btn btn-dark" href="https://wa.me/6281200002026?text=Halo%2C%20saya%20ingin%20pesan%20CheeseBool%20Cheddar%20Lokal%20Matang" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+       <a class="btn btn-dark" href="https://wa.me/6281200002026?text=Halo%20CheeseBool%2C%20saya%20mau%20pesan%20Cheddar" target="_blank" rel="noopener">Pesan via WhatsApp</a>
       </div>
      </article>
-     <article class="product">
-      <div class="foto"><img src="https://images.pexels.com/photos/11164382/pexels-photo-11164382.jpeg" alt="Keju krim dengan madu dan roti baguette"></div>
+     <article class="p">
+      <img src="https://images.pexels.com/photos/12449964/pexels-photo-12449964.jpeg" alt="Keju krim di atas roti">
       <div class="body">
-       <span class="maker">CheeseBool</span>
+       <small>Krim</small>
        <h3>Keju Krim Velvet</h3>
-       <p class="desc">Krim yang halus dan ringan, cocok untuk olesan, saus, dan kue.</p>
-       <div class="sizes">
-        <span>500 g</span><span>1 kg</span>
+       <p>Tekstur halus untuk olesan roti, bagel, dan kue.</p>
+       <div class="spec">
+        <span>200 g</span><span>1 kg</span>
        </div>
-       <a class="btn btn-dark" href="https://wa.me/6281200002026?text=Halo%2C%20saya%20ingin%20pesan%20CheeseBool%20Keju%20Krim%20Velvet" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+       <a class="btn btn-dark" href="https://wa.me/6281200002026?text=Halo%20CheeseBool%2C%20saya%20mau%20pesan%20Keju%20Krim" target="_blank" rel="noopener">Pesan via WhatsApp</a>
       </div>
      </article>
-     <article class="product">
-      <div class="foto"><img src="https://images.pexels.com/photos/10058789/pexels-photo-10058789.jpeg" alt="Roti dengan olesan keju lembut dan taburan herba"></div>
+     <article class="p">
+      <img src="https://images.pexels.com/photos/36442795/pexels-photo-36442795.jpeg" alt="Roti gandum dengan keju oles dan herba">
       <div class="body">
-       <span class="maker">CheeseBool</span>
+       <small>Oles</small>
        <h3>Keju Oles</h3>
-       <p class="desc">Keju oles yang gurih dan mudah dioleskan, pas untuk roti, biskuit, dan isian.</p>
-       <div class="sizes">
-        <span>200 g</span><span>500 g</span>
+       <p>Gurih dan ringan, siap dioles langsung ke roti hangat.</p>
+       <div class="spec">
+        <span>200 g</span><span>600 g</span>
        </div>
-       <a class="btn btn-dark" href="https://wa.me/6281200002026?text=Halo%2C%20saya%20ingin%20pesan%20CheeseBool%20Keju%20Oles" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+       <a class="btn btn-dark" href="https://wa.me/6281200002026?text=Halo%20CheeseBool%2C%20saya%20mau%20pesan%20Keju%20Oles" target="_blank" rel="noopener">Pesan via WhatsApp</a>
       </div>
      </article>
     </div>
-    <div class="b2b">
-     <div class="txt">
-      <span class="eyebrow" style="color:var(--gold)">Layanan B2B</span>
-      <h3>Pasokan bahan makanan untuk kafe &amp; restoran</h3>
-      <p>Pasokan rutin dengan jadwal yang bisa diatur, harga khusus pembelian volume, dan panduan menu bersama tim kami.</p>
-      <ul>
-       <li>Pengiriman rantai dingin ke Jabodetabek</li>
-       <li>Harga khusus untuk pembelian berkala</li>
-       <li>Panduan penyimpanan dan resep siap pakai</li>
-      </ul>
-      <a class="btn btn-gold" href="mailto:halo@cheesebool.id?subject=Konsultasi%20B2B%20CheeseBool">Konsultasi B2B</a>
-     </div>
-     <img src="https://images.pexels.com/photos/4087566/pexels-photo-4087566.jpeg" alt="Papan keju dengan kacang dan madu">
-    </div>
    </div>
   </section>
-  <!-- 6. COMPETITIVE ADVANTAGES -->
-  <section id="keunggulan" class="alt">
+  <section class="why" id="keunggulan">
    <div class="wrap">
-    <span class="eyebrow">Keunggulan Kami</span>
-    <h2 class="display">Mengapa memilih
-     <br>
-     keju lokal kami.</h2>
-    <div class="adv">
-     <div class="adv-item">
+    <div class="eyebrow">Keunggulan</div>
+    <h2>Mengapa memilih keju lokal kami.</h2>
+    <div class="w-grid">
+     <div class="w">
       <div class="big">100%</div>
-      <h3>Susu segar lokal</h3>
-      <p>Seluruh bahan baku berasal dari peternak dalam negeri.</p>
+      <h4>Susu segar lokal</h4>
+      <p>Dibeli dari peternak sekitar, dengan asal bahan yang jelas.</p>
      </div>
-     <div class="adv-item">
+     <div class="w">
       <div class="big">Hemat</div>
-      <h3>Harga kompetitif</h3>
-      <p>Lebih terjangkau dibanding keju impor dengan kualitas yang setara.</p>
+      <h4>Harga kompetitif</h4>
+      <p>Harga yang masuk akal untuk rumah tangga maupun usaha kecil.</p>
      </div>
-     <div class="adv-item">
+     <div class="w">
       <div class="big">Bersih</div>
-      <h3>Tanpa pengawet berlebih</h3>
-      <p>Kami hanya memakai bahan yang dibutuhkan untuk menjaga rasa dan mutu.</p>
+      <h4>Bahan yang jelas</h4>
+      <p>Daftar bahan tertulis di setiap kemasan, tanpa tambahan yang tidak perlu.</p>
      </div>
-     <div class="adv-item">
+     <div class="w">
       <div class="big">Siap</div>
-      <h3>Panduan lengkap</h3>
-      <p>Setiap kemasan disertai panduan penyimpanan dan resep.</p>
+      <h4>Panduan lengkap</h4>
+      <p>Cara simpan dan cara penyajian tersedia untuk setiap produk.</p>
      </div>
     </div>
    </div>
   </section>
-  <!-- 7. ORGANIZATION -->
-  <section id="organisasi">
+  <section class="team" id="tim">
    <div class="wrap">
-    <span class="eyebrow">Struktur Organisasi</span>
-    <h2 class="display">Tim di balik keju.</h2>
-    <div class="org">
-     <div class="person">
-      <div class="avatar">CE</div>
-      <span class="role">Pimpinan</span>
-      <h3>Direktur Utama &amp; Perencana Bisnis</h3>
-      <p>Menentukan arah usaha, strategi pertumbuhan, dan kemitraan dengan peternak.</p>
+    <div class="eyebrow">Struktur Organisasi</div>
+    <h2>Tim di balik keju.</h2>
+    <div class="t-grid">
+     <div class="t">
+      <div class="av">CE</div>
+      <small>Pimpinan</small>
+      <h3>Direktur Utama &amp; Perencanaan Bisnis</h3>
+      <p>Menentukan arah usaha, target, dan kemitraan jangka panjang.</p>
      </div>
-     <div class="person">
-      <div class="avatar">BR</div>
-      <span class="role">Merek &amp; Kreatif</span>
+     <div class="t">
+      <div class="av">BR</div>
+      <small>Merek &amp; Kreatif</small>
       <h3>Kepala Merek &amp; Desain Kreatif</h3>
-      <p>Menjaga cerita merek, kemasan, dan seluruh tampilan visual CheeseBool.</p>
+      <p>Menjaga cerita merek, kemasan, dan konten di setiap kanal.</p>
      </div>
-     <div class="person">
-      <div class="avatar">DP</div>
-      <span class="role">Digital &amp; Operasional</span>
+     <div class="t">
+      <div class="av">DP</div>
+      <small>Digital &amp; Operasional</small>
       <h3>Kepala Platform Digital &amp; Operasional</h3>
-      <p>Mengelola platform digital, produksi, dan distribusi agar pesanan selalu tepat waktu.</p>
+      <p>Mengawasi pesanan, stok, dan pengalaman pelanggan online.</p>
      </div>
     </div>
    </div>
   </section>
-  <!-- 8. PORTFOLIO & ACHIEVEMENTS -->
-  <section id="portofolio" class="alt">
+  <section class="impact" id="dampak">
    <div class="wrap">
-    <span class="eyebrow">Portofolio &amp; Pencapaian</span>
-    <h2 class="display">Angka yang kami banggakan.</h2>
-    <p class="lead">Capaian CheeseBool sejak pertama kali berdiri.</p>
-    <div class="stats">
-     <div class="stat hero-stat">
+    <div class="eyebrow">Portofolio &amp; Pencapaian</div>
+    <h2>Angka yang kami banggakan.</h2>
+    <div class="i-grid">
+     <div class="ic gold">
       <div class="num">5.000+</div>
-      <div class="lbl">kemasan terjual di tahun pertama</div>
+      <p>kemasan terjual di tahun pertama (angka simulasi)</p>
      </div>
-     <div class="stat">
+     <div class="ic">
       <div class="num">15</div>
-      <div class="lbl">kafe &amp; kedai pizza</div>
-      <div class="lbl2">kolaborasi menu bersama</div>
+      <p>kafe &amp; kedai pizza mitra (angka simulasi)</p>
      </div>
-     <div class="stat">
-      <div class="hashtag">#KejuLokalJugaBisa</div>
-      <div class="lbl2">Kampanye digital kami</div>
+     <div class="ic">
+      <div class="hash">#KejuLokalBugaBisa</div>
+      <p>tagar kampanye digital</p>
      </div>
     </div>
+    <p class="note">Semua angka di halaman ini adalah contoh simulasi, bukan data usaha nyata.</p>
    </div>
   </section>
-  <!-- 9. CLIENTS & PARTNERSHIPS -->
-  <section id="mitra">
+  <section class="partners" id="mitra">
    <div class="wrap">
-    <span class="eyebrow">Pelanggan &amp; Kemitraan</span>
-    <h2 class="display">Tumbuh bersama mitra.</h2>
-    <div class="clients">
-     <div class="client">
-      <span class="k">Koperasi</span>
-      <h3>Koperasi Peternak Sapi Perah Jawa Barat</h3>
-      <span class="m">Pemasok susu</span>
+    <div class="eyebrow">Pelanggan &amp; Kemitraan</div>
+    <h2>Tumbuh bersama mitra.</h2>
+    <div class="pa-grid">
+     <div class="pa">
+      <small>Koperasi</small>
+      <h3>Koperasi Peternak Contoh</h3>
+      <span>Mitra pasok susu</span>
      </div>
-     <div class="client">
-      <span class="k">Pizza</span>
-      <h3>Dapur Pizza Nusantara</h3>
-      <span class="m">Menu bersama</span>
+     <div class="pa">
+      <small>Pizza</small>
+      <h3>Dapur Pizza Contoh</h3>
+      <span>Mitra mozzarella</span>
      </div>
-     <div class="client">
-      <span class="k">Bakery (Toko Roti)</span>
-      <h3>Roti Hangat Bakery</h3>
-      <span class="m">Mitra produk</span>
+     <div class="pa">
+      <small>Bakery</small>
+      <h3>Roti Hangat Contoh</h3>
+      <span>Mitra keju krim</span>
      </div>
-     <div class="client">
-      <span class="k">Kedai Kopi</span>
-      <h3>Kedai Kopi Senja</h3>
-      <span class="m">Mitra menu</span>
-     </div>
-     <div class="client">
-      <span class="k">Logistik</span>
-      <h3>Mitra logistik rantai dingin</h3>
-      <span class="m">Distribusi</span>
+     <div class="pa">
+      <small>Kedai Kopi</small>
+      <h3>Kedai Kopi Contoh</h3>
+      <span>Mitra cheddar</span>
      </div>
     </div>
+    <p class="note" style="color:var(--muted)">Nama mitra adalah contoh simulasi.</p>
    </div>
   </section>
-  <!-- 10. LEGAL IDENTITY -->
-  <section id="legal" class="alt">
-   <div class="wrap legal">
-    <div>
-     <span class="eyebrow">Identitas Hukum</span>
-     <h2 class="display">Identitas usaha.</h2>
-     <p class="lead">Informasi badan usaha CheeseBool.</p>
-    </div>
-    <div>
-     <dl>
+  <section class="contact" id="kontak">
+   <div class="wrap c-grid">
+    <div class="c-head">
+     <div class="eyebrow">Identitas Usaha</div>
+     <h2>Identitas usaha.</h2>
+     <p class="lead">Informasi badan usaha CheeseBool, untuk keperluan simulasi tugas.</p>
+     <dl class="facts">
       <div>
        <dt>Nama entitas</dt>
-       <dd>PT CheeseBool</dd>
+       <dd>CheeseBool (simulasi)</dd>
       </div>
       <div>
        <dt>Status</dt>
-       <dd>Produsen keju artisanal berkedudukan di Bogor, Jawa Barat</dd>
+       <dd>Produsen keju artisanal fiktif di Bogor, Jawa Barat</dd>
       </div>
       <div>
        <dt>Komitmen</dt>
-       <dd>Standar sanitasi dan higiene pangan yang ketat</dd>
+       <dd>Bahan jelas dan proses yang bisa dijelaskan</dd>
       </div>
      </dl>
     </div>
-   </div>
-  </section>
-  <!-- 11. CONTACT -->
-  <section id="kontak">
-   <div class="wrap">
-    <span class="eyebrow">Informasi Kontak</span>
-    <h2 class="display">Hubungi kami.</h2>
-    <div class="contact-grid">
-     <div class="c-card wide">
-      <span class="k">Alamat</span>
-      <p>Jl. Raya Peternakan No. 18, Bogor, Jawa Barat</p>
-     </div>
-     <div class="c-card">
-      <span class="k">Email</span> <a class="val" href="mailto:halo@cheesebool.id">halo@cheesebool.id</a>
-     </div>
-     <div class="c-card">
-      <span class="k">WhatsApp</span> <a class="val" href="https://wa.me/6281200002026" target="_blank" rel="noopener">+62 812-0000-2026</a>
-     </div>
-     <div class="c-card wide">
-      <span class="k">Instagram &amp; TikTok</span>
-      <div class="socials">
-       <a href="https://www.instagram.com/cheesebool.id" target="_blank" rel="noopener">Instagram @cheesebool.id</a> <a href="https://www.tiktok.com/@cheesebool.id" target="_blank" rel="noopener">TikTok @cheesebool.id</a>
+    <div>
+     <div class="eyebrow">Informasi Kontak</div>
+     <h2 style="margin:22px 0 30px">Hubungi kami.</h2>
+     <div class="cards">
+      <div class="cbox">
+       <small>Alamat</small>
+       <p>Jl. Raya Patenkan No. 18, Bogor, Jawa Barat</p>
+      </div>
+      <div class="cbox pair">
+       <div>
+        <small>Email</small>
+        <p style="font-size:20px">halo@cheesebool.id</p>
+       </div>
+       <div>
+        <small>WhatsApp</small>
+        <p style="font-size:20px">+62 812-0000-2026</p>
+       </div>
+      </div>
+      <div class="cbox">
+       <small>Instagram &amp; TikTok</small>
+       <div class="chips">
+        <span>instagram.com/cheesebool.id</span><span>tiktok.com/@cheesebool.id</span>
+       </div>
       </div>
      </div>
+     <p class="note" style="color:var(--muted);margin-top:18px">Alamat, email, dan nomor adalah contoh simulasi.</p>
     </div>
    </div>
   </section>
-  <!-- 12. CLOSING CTA -->
-  <section class="closing">
-   <div class="closing-inner">
-    <img src="https://images.pexels.com/photos/4087609/pexels-photo-4087609.jpeg" alt="">
-    <div class="wrap">
-     <span class="eyebrow">Ajakan Kerja Sama</span>
-     <h2 class="display">Mari bawa keju lokal
-      <br>
-      ke <span>meja Anda.</span></h2>
-     <p class="lead">Pesan katalog untuk kebutuhan rumah atau usaha, atau diskusikan kerja sama B2B bersama tim kami.</p>
-     <div class="ctas">
-      <a class="btn btn-gold" href="https://wa.me/6281200002026?text=Halo%2C%20saya%20ingin%20pesan%20katalog%20CheeseBool" target="_blank" rel="noopener">Pesan Sekarang</a> <a class="btn btn-ghost-light" href="mailto:halo@cheesebool.id?subject=Konsultasi%20B2B%20CheeseBool">Konsultasi B2B</a>
-     </div>
+  <section class="cta" id="cta">
+   <div class="wrap">
+    <div class="eyebrow" style="color:var(--gold-2)">Ajakan Kerja Sama</div>
+    <h2>Mari bawa keju lokal ke <em>meja Anda.</em></h2>
+    <p style="color:rgba(255,246,228,.8);max-width:520px;margin-bottom:40px">Pesan katalog untuk kebutuhan rumah atau usaha, atau diskusikan kerja sama B2B bersama tim kami.</p>
+    <div class="cta-row">
+     <a href="#produk" class="btn btn-gold">Pesan Sekarang</a> <a href="#kontak" class="btn btn-line">Konsultasi B2B</a>
     </div>
    </div>
   </section>
   <footer>
-   <div class="wrap">
+   <div class="wrap f-row">
     <div>
-     <strong class="footer-brand">CheeseBool</strong>
-     <p>Keju artisanal lokal dengan kualitas global. Bogor, Indonesia.</p>
+     <b>CheeseBool</b>
+     <br>
+     Keju artisanal lokal dengan kualitas global. Bogor, Indonesia.
     </div>
-    <div class="footer-tim">
-     <p>© 2026 CheeseBool · <b>Website simulasi, perusahaan fiktif</b></p>
-     <p>Kelompok 6 : Kirana Ardianingrum · Hasna Rafifa Hasna Tsania · Janis Tri Putra</p>
+    <div>
+     <div>
+      © 2026 CheeseBool · <strong style="color:var(--gold-2)">Website simulasi, perusahaan fiktif</strong>
+     </div>
+     <div class="team-line">Kelompok 6: Kirana Ardianingrum · Hasna Rafifa Hasna Tsania · Janis Tri Putra</div>
     </div>
    </div>
   </footer>
-   <script src="script.js"></script>
-</body>
+  <script src="script.js"></script>
+ </body>
 </html>
